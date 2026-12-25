@@ -13,10 +13,11 @@ TEXT = (
     "Refill me now and we walk into that 4pm meeting looking "
     "dangerously competent."
 )
+LIMIT = 159
 
 
 def main():
-    assert 1 <= len(TEXT) <= 159, len(TEXT)
+    assert 1 <= len(TEXT) <= LIMIT, len(TEXT)
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as fh:
         fh.write(TEXT + "\n")
